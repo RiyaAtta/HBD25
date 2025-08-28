@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sourish – Name Meaning</title>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+<!-- Same navbar as birthday.html -->
+<nav class="nav">
+    <a class="pill" href="/">Home</a>
+    <span class="divider">|</span>
+    <a class="pill active" href="/name-meaning">Sourish who?</a>
+</nav>
+
+<div class="slideshow-container">
+    <!-- S -->
+    <div class="slide fade">
+        <h2 class="type h">S - Sweetest 🍫</h2>
+        <img src="/images/sweet.jpg" alt="Sweetest" />
+        <p class="type p">You’re the sweetest soul ever 💗</p>
+    </div>
+    <!-- O -->
+    <div class="slide fade">
+        <h2 class="type h">O - Outstanding ✨</h2>
+        <img src="/images/outstanding.jpg" alt="Outstanding" />
+        <p class="type p">Always outstanding in every little thing ✨</p>
+    </div>
+    <!-- U -->
+    <div class="slide fade">
+        <h2 class="type h">U - Unique 🌟</h2>
+        <img src="/images/unique.jpg" alt="Unique" />
+        <p class="type p">No one like you—ever 🌟</p>
+    </div>
+    <!-- R -->
+    <div class="slide fade">
+        <h2 class="type h">R - Riya ❤️</h2>
+        <img src="/images/riya.jpg" alt="Riya & You" />
+        <p class="type p">R is for Riya—always with you, always for you ❤️</p>
+    </div>
+    <!-- I -->
+    <div class="slide fade">
+        <h2 class="type h">I - Irreplaceable 💎</h2>
+        <img src="/images/irreplaceable.jpg" alt="Irreplaceable" />
+        <p class="type p">You’re one in a billion 💎</p>
+    </div>
+    <!-- S -->
+    <div class="slide fade">
+        <h2 class="type h">S - Strong 💪</h2>
+        <img src="/images/strong.jpg" alt="Strong" />
+        <p class="type p">You keep going—no matter what 💪</p>
+    </div>
+    <!-- H -->
+    <div class="slide fade">
+        <h2 class="type h">H - Hero 🦸‍♂️</h2>
+        <img src="/images/hero.jpg" alt="Hero" />
+        <p class="type p">My hero forever 🦸‍♂️</p>
+        <button id="replay-btn" class="pill big" onclick="replayShow()">🔄 Replay</button>
+    </div>
+</div>
+
+<!-- Background music (served by Spring Boot from /static/music/) -->
+<audio id="bg-music" preload="auto" loop>
+    <source src="/music/love.mp3" type="audio/mpeg" />
+</audio>
+
+<!-- “Tap to enable sound” helper (only shows if autoplay is blocked) -->
+<button id="tap-to-play" class="pill floating" style="display:none;">🔊 Tap to play music</button>
+
+<!-- Confetti + slideshow -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="/js/slideshow.js"></script>
+</body>
+</html>

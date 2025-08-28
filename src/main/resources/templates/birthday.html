@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<!-- use class "nav" so CSS matches other page -->
+<nav class="nav">
+    <a class="pill" href="/">Home</a>
+    <span class="divider">|</span>
+    <a class="pill" href="/name-meaning">Sourish who?</a>
+</nav>
+
+<div class="container">
+    <h1>🎉 Happy Birthday <span th:text="${name}"></span>! 🎂</h1>
+    <p>You’re the reason my heart does little happy dances every time I see you 💃🏻 🕺🏻 🥳</p>
+
+    <!-- This button triggers the celebration -->
+    <button id="celebrateBtn" class="pill big">Click for a Surprise 🎁</button>
+
+</div>
+<!-- Surprise Modal -->
+<div id="surpriseModal" class="modal">
+    <div class="modal-content birthday-popup">
+        <span class="close">&times;</span>
+
+        <!-- Balloons floating -->
+        <div class="balloons">
+            🎈 🎉 🎂 🎁 🎊
+        </div>
+
+        <h2>🎂 Happy Birthday Love! 🎂</h2>
+        <p>Wishing you a day filled with love, laughter, and surprises! I wish you endless peace, boundless happiness, good health, and all the success your heart desires. May this year bring you everything you dream of and more 🥰💖</p>
+
+        <!-- Birthday GIF -->
+        <img src="/images/birthday.gif" alt="Birthday Celebration" class="birthday-gif">
+
+        <!-- Extra message -->
+        <p class="popup-msg">You are truly special 🥰✨</p>
+    </div>
+</div>
+
+
+<!-- Background Music: place file at src/main/resources/static/music/happy-birthday.mp3 -->
+<audio id="bg-music" preload="auto" loop>
+    <source src="/music/happy-birthday.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+</audio>
+
+<!-- Tap-to-play helper (only shown if autoplay is blocked) -->
+<button id="tap-to-play" class="pill floating" style="display:none;">🔊 Tap to play music</button>
+
+
+<!-- confetti library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<!-- main JS (see file below) -->
+<script src="/js/script.js" defer></script>
+</body>
+</html>
